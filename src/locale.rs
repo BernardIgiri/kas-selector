@@ -181,9 +181,9 @@ mod test {
                     negotiated_lang_from_str(lang).unwrap()
                         == lang.parse::<LanguageIdentifier>().unwrap()
                 })
-                .extracting(FluentLocale::try_new)
+                .extracting("Testing local with try_new", FluentLocale::try_new)
                 .is_ok()
-                .extracting(|locale| locale.unwrap())
+                .extracting("Unwrap locale if it has no error", |locale| locale.unwrap())
                 .satisfies_with_message("Title found in locale", |locale| {
                     !locale.text(Key::Title, None).is_empty()
                 });

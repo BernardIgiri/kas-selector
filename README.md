@@ -55,7 +55,7 @@ sudo dpkg -i "kas-selector_${x}-1_amd64.deb"
 
 Ensure you have the following installed:
 
-* [Rust (version 1.88 or later)](https://www.rust-lang.org/tools/install)
+* [Rust (version 1.100.1 or later)](https://www.rust-lang.org/tools/install)
 * [GTK4 development libraries](https://gtk-rs.org/gtk4-rs/git/book/installation_linux.html)
 * [cargo-nextest](https://nexte.st)
 

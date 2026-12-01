@@ -2,32 +2,30 @@
 name = "kas-selector"
 version = "0.5.1"
 edition = "2024"
-rust-version = "1.91"
+rust-version = "1.100.1"
 license-file = "LICENSE"
 repository = "https://github.com/BernardIgiri/kas-selector"
 
 [dependencies]
-derive-getters = "0.5.0"
-derive-new = "0.7.0"
-derive_more = { version = "2.0.1", features = ["full"] }
-fluent-bundle = "0.16.0"
+derive-getters = "0.5"
+derive-new = "0.7"
+derive_more = { version = "2.0", features = ["full"] }
+fluent-bundle = "0.16"
 fluent-langneg = "0.13"
-fluent-resmgr = "0.0.8"
-gtk = { version = "0.10.2", package = "gtk4", features = ["v4_14"] }
-indexmap = "2.10.0"
-open = "5.3.2"
-regex = "1.11.1"
-relm4 = "0.10.0"
-relm4-components = "0.10.0"
-strum = { version = "0.27.1", features = ["derive"] }
-thiserror = "2.0.12"
-unic-langid = "0.9.6"
+gtk = { version = "0.11", package = "gtk4", features = ["v4_14"] }
+indexmap = "2.10"
+open = "5.3"
+regex = "1.11"
+relm4 = "0.11"
+relm4-components = "0.11"
+strum = { version = "0.28", features = ["derive"] }
+thiserror = "2.0"
+unic-langid = "0.9"
 
 [dev-dependencies]
-asserting = "0.9.0"
-pretty_assertions = "1.4.1"
-temp-env = "0.3.6"
-tempfile = "3.20.0"
+asserting = "0.18"
+temp-env = "0.3"
+tempfile = "3.20"
 
 [package.metadata.deb]
 maintainer = "Bernard Igiri <bernard.igiri@gmail.com>"
